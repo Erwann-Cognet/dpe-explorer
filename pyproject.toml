@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dpe-explorer"
+version = "0.1.0"
+description = "Pipeline and dashboard on 16 M French energy performance diagnostics (ADEME open data)"
+requires-python = ">=3.10"
+dependencies = ["duckdb>=1.1", "pandas>=2.0", "pyarrow", "requests", "truststore", "streamlit", "plotly"]
+
+[tool.setuptools]
+packages = ["dpe"]
