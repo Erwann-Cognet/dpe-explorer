@@ -140,7 +140,9 @@ with tab_overview:
         )
         fig.update_traces(marker_line_color="white", marker_line_width=0.5,
                           hovertemplate="<b>%{customdata[0]}</b> (%{location})<br>F + G : %{z:.1f} %<br>%{customdata[1]:,} DPE<extra></extra>")
-        fig.update_geos(fitbounds="locations", visible=False)
+        # The default equirectangular projection stretches France ~1.4x horizontally; Mercator is conformal,
+        # so shapes are right at this scale (Plotly's fitbounds does not work with conic projections).
+        fig.update_geos(fitbounds="locations", visible=False, projection_type="mercator")
         fig.update_layout(coloraxis_colorbar=dict(title="%", thickness=12))
         st.plotly_chart(style(fig, 480), use_container_width=True)
         st.caption("Le filtre « Département » ne s'applique pas à la carte. Départements d'outre-mer non représentés.")
