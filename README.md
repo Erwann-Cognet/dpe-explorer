@@ -1,5 +1,9 @@
 # DPE Explorer
 
+**Live app: [dpe-explorer.streamlit.app](https://dpe-explorer.streamlit.app/)** (it may take ~30 s to wake up)
+
+[![DPE Explorer](docs/screenshot.png)](https://dpe-explorer.streamlit.app/)
+
 An interactive dashboard of the energy performance of French housing, built on **all 16.1 million energy
 performance diagnostics (DPE)** published by ADEME since July 2021.
 
